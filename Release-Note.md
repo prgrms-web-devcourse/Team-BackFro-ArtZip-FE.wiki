@@ -5,7 +5,7 @@
 
 # 이전 버전
 ## [v1.1.0](https://github.com/prgrms-web-devcourse/Team-BackFro-ArtZip-FE/releases/tag/v1.1.0)
-## 추가된 주요 기능 (요약)
+### 추가된 주요 기능 (요약)
 - SWR 적용으로 빠른 CSR 데이터 패칭
 - 메인 페이지 속도 개선
 - 현재 SSR 인증 오류 나는 부분 CSR로 대체
