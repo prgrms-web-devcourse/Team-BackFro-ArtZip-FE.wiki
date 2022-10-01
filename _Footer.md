@@ -12,4 +12,3 @@
 - 모바일 반응형 구현
 
 ## [v1.0.0 ](https://github.com/prgrms-web-devcourse/Team-BackFro-ArtZip-FE/releases/tag/v1.0.0)
-- 서비스 릴리즈
