@@ -2,6 +2,9 @@
 ## 추가된 주요 기능
 - `next/image` 적용을 통한 이미지 렌더링 최적화
 - 스와이퍼 버그 수정
+- 유저 페이지 무한 로딩 버그 수정 
+- SWR 캐시로 인한 깜빡임 현상 수정 
+- 시간 함수 버그 수정
 
 # 이전 버전
 ## [v1.1.0](https://github.com/prgrms-web-devcourse/Team-BackFro-ArtZip-FE/releases/tag/v1.1.0)
