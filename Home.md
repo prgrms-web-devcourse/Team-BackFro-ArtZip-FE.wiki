@@ -11,5 +11,8 @@
 [Artzip 사이트 링크](https://artzip.shop/)
 
 Artzip 은 미술 전시회의 정보를 알아보고, 후기를 작성 및 공유할 수 있는 서비스 입니다.
- <p>위의 로고를 클릭하여, Art.zip 으로 접속하세요!</p>
+
+# 시연 영상
+[![Video Label](https://user-images.githubusercontent.com/74234333/202184136-53dee0a1-ce21-4e18-a59c-9d63beac0e65.PNG)](https://www.youtube.com/watch?v=KNDiqPSSkUA)
+
 </div>
